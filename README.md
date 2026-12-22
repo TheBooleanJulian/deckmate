@@ -35,6 +35,8 @@ Deckmate is a single-file, static DJ mixer that runs entirely in the browser. Pa
 
 ## Screenshots
 
+![Two decks loaded with tracks, the library, and the crossfader below](docs/screenshots/mixer.png)
+
 ![Deckmate hero](assets/hero.png)
 
 ## Why it needs real hosting
@@ -112,12 +114,14 @@ This repository uses a simple major/minor version format:
 - Library building from links/IDs/playlists, with shuffle-by-default order and search/filter
 - Manual tap-BPM per deck
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
