@@ -35,6 +35,8 @@ Deckmate is a single-file, static DJ mixer that runs entirely in the browser. Pa
 
 ## Screenshots
 
+![Two decks loaded with tracks, the library, and the crossfader below](docs/screenshots/mixer.png)
+
 ![Deckmate hero](assets/hero.png)
 
 ## Why it needs real hosting
